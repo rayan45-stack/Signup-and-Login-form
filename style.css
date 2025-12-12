@@ -1,0 +1,99 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    font-family: Arial narrow, sans-serif;
+}
+body {
+    background-color: rgb(172, 201, 255);
+}
+div {
+    background-color: aliceblue;
+    padding: 20px;
+    margin: 12px;
+    padding-right: 0%;
+    padding-left: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 10px 10px rgba(0, 0, 0, 0.152);
+}
+.signup-form {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    width: 340px;
+}
+.signup-form h1 {
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 18px;
+    padding-right: 36px;
+}
+.signup-form input {
+    font-size: 16px;
+    padding: 12px;
+    margin: 6px;
+    width: 80%;
+    border-radius: 12px;
+    border: none;
+    box-shadow: 0 1px rgba(0, 0, 0, 0.26);
+}
+.signup-form button {
+    font-size: 20px;
+    padding: 12px;
+    width: 87%;
+    margin: 6px;
+    border-radius: 12px;
+    background-color: white;
+    border-color: darkblue;
+}
+.signup-form button:hover {
+    background-color: darkblue;
+    color: white;
+}
+#text {
+    padding: 8px;
+    margin: 6px;
+    text-align: center;
+    padding-right: 38px;
+}
+.login {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    width: 340px;
+}
+.login h1 {
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 18px;
+    padding-right: 36px;
+}
+.login input {
+    font-size: 16px;
+    padding: 12px;
+    margin: 6px;
+    width: 80%;
+    border-radius: 12px;
+    border: none;
+    box-shadow: 0 1px rgba(0, 0, 0, 0.26);
+}
+.login button {
+    font-size: 20px;
+    padding: 12px;
+    width: 87%;
+    margin: 6px;
+    border-radius: 12px;
+    background-color: white;
+    border-color: darkblue;
+}
+.login button:hover {
+    background-color: darkblue;
+    color: white;
+}
+.login p {
+    padding: 8px;
+    margin: 6px;
+    text-align: center;
+    padding-right: 38px;
+}
